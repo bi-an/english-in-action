@@ -13,3 +13,4 @@ reservation 预定，保留
 - make a reservation 订座/房
 matcha 抹茶
 milk tea 奶茶
+steamed bun 中式面食，馒头。steamed 蒸熟的，bun 小圆面包
