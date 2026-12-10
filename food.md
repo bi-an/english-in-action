@@ -14,3 +14,9 @@ reservation 预定，保留
 matcha 抹茶
 milk tea 奶茶
 steamed bun 中式面食，馒头。steamed 蒸熟的，bun 小圆面包
+Harumi mandarin  /hɑːˈruːmi/  耙耙柑
+- Harumi 是日语“春”和“见”的合音，因为耙耙柑初春成熟上市
+- mandarin 柑橘
+	- 最早来自葡萄牙语，再借自马来语，再追溯到梵语，原本指中国古代的官员（“满大人”）；
+	- 后来西方人把中国官员说的话叫 **Mandarin** → 普通话；
+	- 又把中国这种好剥皮的橘柑叫 **mandarin orange**，慢慢简成 mandarin。
